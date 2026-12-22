@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casebound: play the web demo</title>
+<meta name="description" content="A one-handed courtroom mystery built with React Native and Expo. Play the web demo.">
+<meta property="og:title" content="Casebound: a courtroom mystery you can play in your browser">
+<meta property="og:description" content="Search the scene. Break the witness story. Change the verdict. React Native, Expo, Supabase, Jest.">
+<meta property="og:image" content="https://dawood2k1.github.io/casebound/preview.jpg">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0e14; color: #e8ecf1; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { min-height: 100%; display: flex; align-items: center; justify-content: center; gap: 64px; padding: 24px; box-sizing: border-box; }
+  .phone { width: 400px; height: min(844px, calc(100vh - 48px)); border: 10px solid #1d232c; border-radius: 40px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.5); flex: none; }
+  iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .about { max-width: 380px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 12px; }
+  p { margin: 0 0 14px; color: #b4bdc8; }
+  a { color: #ecb95c; }
+  @media (max-width: 860px) { .about { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="phone"><iframe src="./" title="Casebound web demo"></iframe></div>
+  <div class="about">
+    <h1>Casebound</h1>
+    <p>A one-handed courtroom mystery for phones. Search the scene, test the evidence, then take the witness's story apart.</p>
+    <p>Start with case 01: it takes about five minutes.</p>
+    <p>Built with React Native, Expo, Supabase and Jest by Muhammad Dawood. Cloud saves are switched off in this web demo; progress stays in your browser.</p>
+    <p><a href="https://github.com/Dawood2k1/casebound">Code on GitHub</a> · <a href="https://dawood2k1.github.io/">Portfolio</a></p>
+  </div>
+</main>
+</body>
+</html>
