@@ -1,5 +1,12 @@
 # Casebound
 
+**[Play it in your browser](https://dawood2k1.github.io/casebound/)** (web demo; cloud saves are switched off there)
+
+![Casebound on a phone: the home screen, the theatre scene and an evidence close-up](docs/images/casebound.jpg)
+
+My final project for CM3050 Mobile Development, University of London. The module
+mark was 87%, the highest of all candidates in the April–September 2026 session.
+
 Casebound is a local-first, one-handed courtroom mystery built with React
 Native and Expo SDK 57. The player investigates visual locations, understands
 physical and digital clues, challenges witnesses and reconstructs the case for
